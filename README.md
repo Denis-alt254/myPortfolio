@@ -1,69 +1,42 @@
-Portfolio Website
+MyPortfolio V2
 
-Welcome to my portfolio website! This site showcases my skills, projects, and experience as a Software Engineer. It is designed to give you a glimpse into my work and how I approach solving problems with creativity and technical expertise.
+This repository now includes a React frontend and an Express backend using PostgreSQL for data handling.
 
-Table of Contents
-About Me
+## Architecture
+- Frontend: React + Vite
+- Backend: Node.js + Express
+- Database: PostgreSQL (replacing MongoDB)
 
-Technologies Used
+## Features
+- Dynamic project list loaded from PostgreSQL
+- Contact form that saves messages to the database
+- Modern responsive React UI
+- Backend API with `/api/projects` and `/api/contact`
 
-Features
+## Setup
+1. Copy environment variables:
+   - `cp server/.env.example server/.env`
+2. Install dependencies:
+   - `npm install`
+   - `npm install --prefix client`
+3. Start development servers:
+   - `npm run dev`
 
-Installation
+## Production build
+1. Build the frontend:
+   - `npm run build`
+2. Start the backend:
+   - `npm start`
 
-Usage
+## PostgreSQL
+- The backend reads `DATABASE_URL` from `server/.env`
+- Default example: `postgresql://postgres:password@localhost:5432/myportfolio`
+- The backend creates `contacts` and `projects` tables automatically on startup
 
-Contact
+## API Endpoints
+- `GET /api/projects`
+- `POST /api/contact`
 
-About Me
-
-I’m Denis, a Software Engineer. With a passion for full-stack development, I am always looking for new challenges to push my limits and grow. I created this website to highlight my work and make it easier for clients and collaborators to connect with me.
-
-Technologies Used
-
-This portfolio website was built with the following technologies:
-
-HTML5
-
-CSS3
-
-Features
-
-Responsive Design: The website is mobile-friendly and adjusts to different screen sizes.
-
-Interactive Elements: Includes smooth animations and interactive project showcases.
-
-Project Gallery: Displays a selection of projects that demonstrate my skills and experience.
-
-Contact Form: Provides an easy way to reach out for potential collaborations or inquiries.
-
-Installation
-
-To view the website locally, follow these steps:
-
-Clone the repository to your local machine:
-
-bash
-Copy
-https://github.com/Denis-alt254/myPortfolio.git
-Navigate to the project folder:
-
-bash
-Copy
-cd portfolio
-Open the index.html file in your web browser to view the site.
-
-Alternatively, you can visit the live version of the website at https://denis-alt254.github.io/myPortfolio/.
-
-Usage
-
-Once the website is open in your browser, you can navigate through different sections:
-
-The About Me page gives you an overview of my background.
-
-The Projects page showcases my work and projects, including detailed descriptions and live links.
-
-The Contact section allows you to reach out to me directly.
-
-Contact
-If you have any questions or would like to get in touch, feel free to reach out through the Contact page on the website or email me directly at deniskipkurui2024@gmail.com.
+## Notes
+- The legacy static site remains in the project root as version 1.
+- Version 2 is implemented in `client/` + `server/`.

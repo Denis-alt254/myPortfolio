@@ -1,0 +1,10 @@
+context/
+node_modules
+client/node_modules
+.env
+client/dist
+dist
+.vscode
+npm-debug.log*
+yarn-error.log*
+.DS_Store
